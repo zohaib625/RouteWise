@@ -1,0 +1,19 @@
+8
+Warehouse
+City Center
+University
+Hospital
+Airport
+Railway Station
+Industrial Area
+Residential Area
+9
+Warehouse|City Center|5
+Warehouse|Industrial Area|7
+City Center|University|6
+City Center|Railway Station|4
+City Center|Hospital|8
+University|Airport|7
+Hospital|Residential Area|5
+Railway Station|Residential Area|6
+Industrial Area|Airport|12
