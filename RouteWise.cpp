@@ -1145,6 +1145,11 @@ public:
         if (srcIdx == -1 || destIdx == -1) {
             cout << "Invalid source or destination location!\n";
             return;
+            if (srcIdx == destIdx) {
+            cout << "\nSource and Destination are the same: " << sourceName << "\n";
+            cout << "Total Distance: 0 km\n";
+            return;
+           }
         }
 
         int minDistance[MAX_LOCATIONS];      // Source se har location tak ka kam se kam fasla
