@@ -7,7 +7,7 @@ Every data structure is **implemented from scratch** — no STL containers (`vec
 
 ---
 
-## Features
+### Features
 
 - Register customers and parcels (dynamic memory, unique-ID checks)
 - Fast parcel lookup by tracking ID using a **hash table with linear probing**
