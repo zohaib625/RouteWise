@@ -92,6 +92,9 @@ Industrial Area – Airport (12 km)
 The program also preloads 3 customers (101–103) and 5 parcels (1001–1005) with different priorities for demonstration.
 
 **Example result:** Warehouse → City Center → University → Airport = **18 km** (shortest route).
+**Example results:**
+- Shortest route (Dijkstra): Warehouse → City Center → University → Airport = **18 km**
+- Minimum Delivery Network (Prim's MST): Total minimum network cost = **40 km**
 
 ## Team
 
